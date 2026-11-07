@@ -1,5 +1,6 @@
 {
   "blogs": [
+    {"id":355,"title":"ChatGPT画像生成の使い方｜仕事で使えるプロンプト3選","description":"ChatGPT画像生成の使い方を解説。Images 2.6の発表を手がかりに、仕事で使えるプロンプト3選、修正依頼の伝え方、公開前の確認手順を紹介します。","thumbnail":"/images/blogs_images/blog-card355.webp","alt":"ChatGPT画像生成を仕事で使うためのプロンプト3選","link":"/blogs/blog355.html","date":"2026-11-07"},
     {"id":354,"title":"AI検索対策｜AIに「おすすめ」を聞く人に選ばれる記事の3条件","description":"AI検索対策を解説。AIに「おすすめ」を聞く人の検索・質問を予測し、回答の根拠に選ばれやすい記事の3条件と情報整理の手順を紹介します。","thumbnail":"/images/blogs_images/blog-card354.webp","alt":"AI検索対策とAIにおすすめを聞く人に選ばれる記事の条件","link":"/blogs/blog354.html","date":"2026-11-04"},
     {"id":353,"title":"AI画像の見分け方｜AIに聞く前の確認手順3つ","description":"AI画像の見分け方を解説。GoogleとOpenAIの検証機能を手がかりに、出所・検証シグナル・元情報を確認する手順と、仕事で使えるプロンプトを紹介します。","thumbnail":"/images/blogs_images/blog-card353.webp","alt":"AI画像の見分け方と確認手順","link":"/blogs/blog353.html","date":"2026-11-03"},
     {"id":352,"title":"AIにパソコン操作を任せる方法｜仕事で使うプロンプト3選","description":"AIにパソコン操作を任せる方法を解説。GPT-6.1 Terraの発表を手がかりに、最初に任せる業務、仕事で使うプロンプト3選、承認と記録の設計を紹介します。","thumbnail":"/images/blogs_images/blog-card352.webp","alt":"AIにパソコン操作を任せる方法","link":"/blogs/blog352.html","date":"2026-11-02"},
