@@ -1,5 +1,6 @@
 {
   "blogs": [
+    {"id":357,"title":"AI脆弱性診断とは？中小企業が安全に始める3つの確認","description":"AI脆弱性診断とは何かを解説。OpenAIのGPT-6 Cyber発表を手がかりに、中小企業が自社のWebサイトやシステムを安全に確認する3つの手順と依頼文を紹介します。","thumbnail":"/images/blogs_images/blog-card357.webp","alt":"AI脆弱性診断を中小企業が安全に始める3つの確認","link":"/blogs/blog357.html","date":"2026-11-09"},
     {"id":356,"title":"AIで競合調査する方法｜ChatGPTに聞くプロンプト3選","description":"AIで競合調査する方法を解説。ChatGPTに聞くプロンプト3選、AIが根拠にしやすい情報、比較表の確認手順を中小企業向けに紹介します。","thumbnail":"/images/blogs_images/blog-card356.webp","alt":"AIで競合調査を始めるためのChatGPTプロンプト3選","link":"/blogs/blog356.html","date":"2026-11-08"},
     {"id":355,"title":"ChatGPT画像生成の使い方｜仕事で使えるプロンプト3選","description":"ChatGPT画像生成の使い方を解説。Images 2.6の発表を手がかりに、仕事で使えるプロンプト3選、修正依頼の伝え方、公開前の確認手順を紹介します。","thumbnail":"/images/blogs_images/blog-card355.webp","alt":"ChatGPT画像生成を仕事で使うためのプロンプト3選","link":"/blogs/blog355.html","date":"2026-11-07"},
     {"id":354,"title":"AI検索対策｜AIに「おすすめ」を聞く人に選ばれる記事の3条件","description":"AI検索対策を解説。AIに「おすすめ」を聞く人の検索・質問を予測し、回答の根拠に選ばれやすい記事の3条件と情報整理の手順を紹介します。","thumbnail":"/images/blogs_images/blog-card354.webp","alt":"AI検索対策とAIにおすすめを聞く人に選ばれる記事の条件","link":"/blogs/blog354.html","date":"2026-11-04"},
