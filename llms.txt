@@ -520,6 +520,10 @@ MIRAINAの美容業界特化サービス。美容室・サロン向けにAI活�
 
 - [最新ブログ: ChatGPT for Wordの使い方｜Wordで要約・修正する手順と料金](https://miraina-ai.com/blogs/blog311.html): ChatGPT for Wordを使い、Word文書の要約・下書き・選択範囲の修正を進める手順を解説。導入条件、料金、文書確認の注意点をOpenAI公式情報で整理します。
 
+- [ChatGPTでお店を探す人に選ばれる情報整備｜店舗向け3つの準備](https://miraina-ai.com/blogs/blog359.html)
+  - **更新日**: 2026.11.11
+  - **概要**: ChatGPTでお店を探す人に選ばれるため、店舗サイト・料金・予約情報を整える3つの準備を、OpenAIの最新発表をもとに解説します。
+
 ### beauty-dx サービス詳細
 
 - [美容室・サロン特化型AI活用支援](https://miraina-ai.com/beauty-dx/services/gen-ai-support.html): 美容室・サロンの業務にAIを活用した効率化・仕組み化を支援。業務棚卸しからAI設計・ワークフロー構築・定着支援まで。月額98,000円〜。
