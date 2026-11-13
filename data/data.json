@@ -1,5 +1,6 @@
 {
   "blogs": [
+    {"id":361,"title":"Google検索がGemini 4で刷新、AI回答に引用される情報の整え方","description":"Google検索のGemini 4更新をもとに、AI回答に引用される情報の整え方を解説。検索者・AI利用者の質問を予測し、店舗・中小企業が確認したい3つの情報を紹介します。","thumbnail":"/images/blogs_images/blog-card361.webp","alt":"Google検索のAI回答に引用される情報の整え方","link":"/blogs/blog361.html","date":"2026-11-13"},
     {"id":360,"title":"AIに仕事の判断を任せていい？人が確認すべき3つの場面","description":"AIに仕事の判断を任せてよい範囲を解説。人が確認すべき3つの場面、根拠を示させるプロンプト、導入時の確認フローを中小企業向けに紹介します。","thumbnail":"/images/blogs_images/blog-card360.webp","alt":"AIに仕事の判断を任せる前に人が確認すべき3つの場面","link":"/blogs/blog360.html","date":"2026-11-12"},
     {"id":359,"title":"ChatGPTでお店を探す人に選ばれる情報整備｜店舗向け3つの準備","description":"ChatGPTでお店を探す人に選ばれるための情報整備を解説。OpenAIの最新発表をもとに、店舗サイト・料金・予約情報を整える3つの準備を紹介します。","thumbnail":"/images/blogs_images/blog-card359.webp","alt":"ChatGPTでお店を探す人に選ばれる店舗情報の整え方","link":"/blogs/blog359.html","date":"2026-11-11"},
     {"id":358,"title":"AIで店舗集客を考える方法｜地図情報を使うプロンプト3選","description":"AIで店舗集客を考える方法を解説。地図情報を使った企画づくりの質問例、AIが根拠にしやすい公式情報、公開前の確認手順を中小企業向けに紹介します。","thumbnail":"/images/blogs_images/blog-card358.webp","alt":"AIで店舗集客を考える地図情報プロンプト3選","link":"/blogs/blog358.html","date":"2026-11-10"},
