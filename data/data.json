@@ -1,5 +1,6 @@
 {
   "blogs": [
+    {"id":362,"title":"Geminiのタスク自動化が日本へ拡大｜予約・手配を任せる前の3つの確認","description":"Geminiのタスク自動化が日本へ拡大。予約・手配をAIに頼む前に確認したい範囲、承認、個人情報の3点と、仕事で使える依頼文を紹介します。","thumbnail":"/images/blogs_images/blog-card362.webp","alt":"Geminiのタスク自動化を予約や手配に使う前の確認方法","link":"/blogs/blog362.html","date":"2026-11-14"},
     {"id":361,"title":"Google検索がGemini 4で刷新、AI回答に引用される情報の整え方","description":"Google検索のGemini 4更新をもとに、AI回答に引用される情報の整え方を解説。検索者・AI利用者の質問を予測し、店舗・中小企業が確認したい3つの情報を紹介します。","thumbnail":"/images/blogs_images/blog-card361.webp","alt":"Google検索のAI回答に引用される情報の整え方","link":"/blogs/blog361.html","date":"2026-11-13"},
     {"id":360,"title":"AIに仕事の判断を任せていい？人が確認すべき3つの場面","description":"AIに仕事の判断を任せてよい範囲を解説。人が確認すべき3つの場面、根拠を示させるプロンプト、導入時の確認フローを中小企業向けに紹介します。","thumbnail":"/images/blogs_images/blog-card360.webp","alt":"AIに仕事の判断を任せる前に人が確認すべき3つの場面","link":"/blogs/blog360.html","date":"2026-11-12"},
     {"id":359,"title":"ChatGPTでお店を探す人に選ばれる情報整備｜店舗向け3つの準備","description":"ChatGPTでお店を探す人に選ばれるための情報整備を解説。OpenAIの最新発表をもとに、店舗サイト・料金・予約情報を整える3つの準備を紹介します。","thumbnail":"/images/blogs_images/blog-card359.webp","alt":"ChatGPTでお店を探す人に選ばれる店舗情報の整え方","link":"/blogs/blog359.html","date":"2026-11-11"},
