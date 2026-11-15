@@ -536,6 +536,10 @@ MIRAINAの美容業界特化サービス。美容室・サロン向けにAI活�
   - **更新日**: 2026.11.14
   - **概要**: Geminiのタスク自動化が日本へ拡大した発表をもとに、予約・手配をAIに頼む前の範囲、承認、個人情報の確認方法を紹介します。
 
+- [Gemini Decisions API発表｜AI仕分けで人に回す基準3つ](https://miraina-ai.com/blogs/blog363.html)
+  - **更新日**: 2026.11.15
+  - **概要**: Gemini Decisions API発表をもとに、問い合わせや申込内容のAI仕分けで人に回す基準と、確認を残す依頼文を紹介します。
+
 ### beauty-dx サービス詳細
 
 - [美容室・サロン特化型AI活用支援](https://miraina-ai.com/beauty-dx/services/gen-ai-support.html): 美容室・サロンの業務にAIを活用した効率化・仕組み化を支援。業務棚卸しからAI設計・ワークフロー構築・定着支援まで。月額98,000円〜。
