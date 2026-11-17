@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 365,
+      "title": "OpenAI APIの国内処理が日本で開始｜社内資料を使う前の3つの確認",
+      "description": "OpenAI APIの国内処理に関する発表をもとに、社内資料をAIで扱う前に確認したい対象範囲・契約・入力情報の3点と、確認用プロンプトを紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card365.webp",
+      "alt": "OpenAI APIで社内資料を扱う前に確認する国内処理の条件",
+      "link": "/blogs/blog365.html",
+      "date": "2026-11-17"
+    },
+    {
       "id": 364,
       "title": "AIに仕事を頼む方法｜成果物と確認を決めるプロンプト3選",
       "description": "AIに仕事を頼む方法を解説。OpenAI・Upworkの最新調査を手がかりに、任せる範囲、成果物、確認を決めるプロンプト3選と外注の使い分けを紹介します。",

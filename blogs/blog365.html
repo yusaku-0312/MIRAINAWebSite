@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>OpenAI APIの国内処理が日本で開始｜社内資料を使う前の3つの確認 | MIRAINAブログ</title>
+    <meta name="description" content="OpenAI APIの国内処理に関する発表をもとに、社内資料をAIで扱う前に確認したい対象範囲・契約・入力情報の3点と、確認用プロンプトを紹介します。">
+    <meta property="og:title" content="OpenAI APIの国内処理が日本で開始｜社内資料を使う前の3つの確認">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://miraina-ai.com/blogs/blog365.html">
+    <meta property="og:image" content="https://miraina-ai.com/images/blogs_images/blog365-1.webp">
+    <meta property="og:description" content="OpenAI APIで社内資料を扱う前に確認したい3つのことを紹介します。">
+    <link rel="canonical" href="https://miraina-ai.com/blogs/blog365.html">
+    <link rel="icon" href="/images/favicon.ico">
+    <link rel="stylesheet" href="/css/reset.css">
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/blog_article.css">
+    <style>.article-body .code-block pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#f5f5f5}.article-body .code-block pre code{color:inherit;background:transparent}.article-cta .cta-title{color:#fff}</style>
+</head>
+<body>
+    <header class="header"><div class="container header-inner"><a class="header-logo" href="/"><img src="/images/company-logo.webp" alt="MIRAINA" width="120" height="40"></a><div class="hamburger" id="js-hamburger"><span></span><span></span><span></span></div><nav class="header-nav"><div class="nav-item"><a href="/services.html" class="nav-link">サービス</a></div><div class="nav-item"><a href="/about.html" class="nav-link">MIRAINAについて</a></div><div class="nav-item"><a href="/works.html" class="nav-link">事例紹介</a></div><div class="nav-item"><a href="/blogs.html" class="nav-link">ブログ</a></div><div class="nav-item"><a href="/contact.html" class="nav-link btn-contact">お問い合わせ</a></div></nav></div><div class="mobile-menu" id="js-mobile-menu"><nav class="mobile-nav"><div class="mobile-nav-item"><a href="/services.html" class="mobile-nav-link">サービス</a></div><div class="mobile-nav-item"><a href="/about.html" class="mobile-nav-link">MIRAINAについて</a></div><div class="mobile-nav-item"><a href="/works.html" class="mobile-nav-link">事例紹介</a></div><div class="mobile-nav-item"><a href="/blogs.html" class="mobile-nav-link">ブログ</a></div><div class="mobile-nav-item"><a href="/contact.html" class="mobile-nav-link">お問い合わせ</a></div></nav></div></header>
+    <main>
+        <div class="container breadcrumbs"><ul><li><a href="/index.html">ホーム</a></li><li><a href="/blogs.html">ブログ</a></li><li>OpenAI APIの国内処理が日本で開始</li></ul></div>
+        <article class="article-container">
+            <header class="article-header"><div class="article-meta"><span class="article-date">2026.11.17</span><div class="article-tags"><span class="article-tag">OpenAI API</span><span class="article-tag">AIセキュリティ</span><span class="article-tag">AI活用</span></div></div><h1 class="article-title">OpenAI APIの国内処理が日本で開始｜社内資料を使う前の3つの確認</h1><div class="article-thumbnail"><img src="/images/blogs_images/blog365-1.webp" alt="OpenAI APIで社内資料を扱う前に確認する国内処理の条件" width="1200" height="675" fetchpriority="high"></div></header>
+            <section class="article-summary"><h2 class="sr-only">記事の概要</h2><p>「ChatGPTに社内資料を貼っても大丈夫？」「国内で処理されるなら、そのまま使える？」。AI活用が苦手な人ほど、便利さの前に情報の扱いが不安になります。OpenAIは2026年11月10日、GPT-6 LunaのAPIで日本の推論レジデンシーを一般提供開始したと案内しました。この記事では、発表の対象を正しく読み、社内資料をAIで扱う前に確認する3つのことと、実務で使える確認用プロンプトを紹介します。</p></section>
+            <div class="article-toc"><div class="toc-title">目次</div><ul><li><a href="#section1">1. まず押さえるべき発表内容</a></li><li><a href="#section2">2. 検索語とAIへの依頼を予測する</a></li><li><a href="#section3">3. 社内資料を使う前の3つの確認</a></li><li><a href="#section4">4. AIが参照しやすい社内ルールの形</a></li><li><a href="#section5">5. 仕事で使うプロンプト3選</a></li><li><a href="#section6">6. まとめ</a></li></ul></div>
+            <div class="article-body">
+                <h2 id="section1">1. まず押さえるべき発表内容</h2>
+                <p><strong>OpenAIは2026年11月10日、GPT-6 LunaのAPIにおいて、日本・インド・オーストラリアで推論レジデンシーを一般提供開始したと案内しました。</strong>対象となるリクエストでは、選択した国でリクエスト処理とモデル推論が行われる、とされています。Responses APIとChat Completions APIで、テキスト・画像の入力とテキスト出力を扱う案内です。</p>
+                <p>一方で、この発表は「すべてのChatGPT利用」「すべてのデータ保管」「どの契約でも国内処理」を意味しません。OpenAIの案内では、承認済みで有効なZero Data Retention（ZDR）がある組織が、リージョナルAPIプロジェクトを作成し、Storage &amp; Processingを選ぶ手順が示されています。自社の契約、使う製品、モデル、プロジェクト設定が対象かを、導入担当者と公式ドキュメントで確かめる必要があります。</p>
+                <div class="article-table-wrapper"><table class="article-table"><thead><tr><th>確認したいこと</th><th>今回の発表で分かること</th><th>自社で別途確かめること</th></tr></thead><tbody><tr><th>対象製品</th><td>GPT-6 LunaのAPI</td><td>普段使うChatGPTや連携ツールが対象か</td></tr><tr><th>処理場所</th><td>対象リクエストの処理・推論を選択国で実施</td><td>保存、ログ、バックアップの扱いと設定</td></tr><tr><th>利用条件</th><td>承認済み・有効なZDRとリージョナル設定</td><td>契約、権限、社内承認の有無</td></tr></tbody></table></div>
+                <h2 id="section2">2. 検索語とAIへの依頼を予測する</h2>
+                <p>AIに慣れていない人は、「ChatGPTに社内資料を入れていい？」「AIは日本で処理される？」「顧客情報を貼って大丈夫？」と検索するでしょう。知りたいのは専門用語の意味より、今使っている画面で何を入力してよいか、間違えたときに誰が止めるかです。まずは、公開済み資料や匿名化したサンプルから試す、という答えが実務に向いています。</p>
+                <p>すでにAIを使う担当者は、「この利用形態で、入力・処理・保存・ログの場所を、公式根拠と確認日つきで表にして」「顧客名を伏せた問い合わせを要約し、外部送信してはいけない項目を分けて」のように聞くはずです。AIが回答の根拠にしやすいのは、対象サービス、適用条件、更新日、責任者、例外が一つのページで確認できる記事や社内規程です。もっともらしい説明だけでは、確認に戻れません。</p>
+                <h2 id="section3">3. 社内資料を使う前の3つの確認</h2>
+                <h3>確認1：使う画面・契約・設定を特定する</h3>
+                <p>「ChatGPT」という名前だけで判断せず、ブラウザ版、API、社内で接続したアプリのどれかを分けます。次に、組織の契約プラン、管理者設定、APIプロジェクト、選択モデルを記録します。同じ会社のサービスでも、利用条件は同じとは限りません。国内処理の案内を見つけても、対象外の経路へ自動的に適用されると考えないことが大切です。</p>
+                <h3>確認2：入力情報を公開・社内・機微に分ける</h3>
+                <p>公開済みのWeb記事、一般的なひな形、匿名化済みの議事録は最初に試しやすい情報です。一方、顧客名、個人連絡先、未公開の売上、契約書、ログイン情報、健康情報などは、社内ルールと承認なしに試行用プロンプトへ入れません。資料全体を渡す必要があるのか、項目を伏せた抜粋で足りるのかも先に考えます。</p>
+                <h3>確認3：保存・出力・共有の担当を決める</h3>
+                <p>入力時だけ注意しても、AIが作った要約をチャット、メール、共有フォルダへ貼れば、新しい情報管理が始まります。誰が結果を確認し、どこへ保存し、誰に共有してよいかを決めます。金額、契約条件、個人情報、法令に関わる内容は、元資料と照合する人を明記しましょう。<a href="/blogs/blog360.html">AIに仕事の判断を任せる範囲</a>のように、AIの下書きと人の確定を分ける設計が基本です。</p>
+                <h2 id="section4">4. AIが参照しやすい社内ルールの形</h2>
+                <p>AIに「この資料は使ってよい？」と聞く担当者へ、毎回口頭だけで答えると、判断がぶれます。社内向けのAI利用ルールは、禁止語を並べるよりも、対象・条件・例外・相談先を短く整理すると使われやすくなります。たとえば「公開済みの製品資料は要約可」「顧客特定情報は管理者承認済みの経路だけ」「契約・価格・対外送信は担当者が原典を確認」のように書きます。</p>
+                <p>これはAIへの入力だけでなく、顧客から「御社はAIに何を預けるのか」と聞かれた際の説明にも使えます。<strong>MIRAINAの視点：</strong>安全なAI活用は、厳しいルールを作ることだけでは進みません。「誰が、どの情報を、どの経路で、どこまで使えるか」を一枚にし、迷ったときの相談先を置くことで、使ってよい業務から小さく始められます。AIに説明させるための文章も、最終的には人が確認できる運用情報であることが重要です。</p>
+                <p>外部向けの記事を整える場合も、サービス内容、料金や対象範囲、更新日、問い合わせ先を明示すると、AIが参照する際にも利用者が原典へ戻りやすくなります。<a href="/blogs/blog354.html">AI検索対策の記事の条件</a>、<a href="/blogs/blog342.html">ChatGPTで調べるプロンプト</a>も参考にしてください。</p>
+                <h2 id="section5">5. 仕事で使うプロンプト3選</h2>
+                <p>以下は、AIに安全性を保証させるためではなく、導入前の確認漏れを減らすための依頼文です。出力は必ず契約書、管理画面、公式ドキュメントと照合してください。</p>
+                <div class="code-block"><pre><code>1. 利用形態を確認表にする&#10;当社のAI利用形態は[ブラウザ版／API／連携アプリ]です。入力、処理、保存、ログ、出力共有について、確認すべき公式資料・管理画面・担当者を表にしてください。不明な点は推測せず「要確認」と書いてください。&#10;&#10;2. 資料を入力前に仕分ける&#10;次の資料の項目を、公開情報、社内情報、個人情報・機微情報、契約・法務確認が必要な情報に分けてください。[資料の項目]。AIに入力する前に伏せる候補と、確認担当も出してください。&#10;&#10;3. AI利用ルールの下書きを作る&#10;[部署名]が[利用予定のAI]で資料を要約する場合の、A4一枚の確認ルール案を作ってください。使ってよい情報、使わない情報、承認が必要な操作、保存先、相談先、更新日を含めてください。法的な適合判断はせず、確認が必要な点を残してください。</code></pre></div>
+                <p>「国内で処理されるか」だけを質問して終えるのではなく、対象サービス、設定、保存、担当まで質問に入れると、導入判断に必要な情報が残ります。業務ごとの情報分類や、利用ルールの作成から始めたい場合は、<a href="/services/ai_consulting.html">生成AI活用支援</a>へご相談ください。</p>
+                <h2 id="section6">6. まとめ</h2>
+                <p>OpenAIの日本向け推論レジデンシー開始は、AIを業務で使う際に処理場所を検討する選択肢の一つです。ただし、対象はGPT-6 LunaのAPIと条件付きの設定であり、すべてのChatGPT利用を意味しません。使う画面・契約・設定を特定する、入力情報を分ける、保存と確認の担当を決める。この3点を先に確認すれば、AIが苦手な人も社内資料を扱う最初の一歩を安全に設計できます。</p>
+                <div class="article-references"><div class="ref-title">参考リンク（2026年11月17日確認）</div><ul><li><a href="https://openai.com/products/release-notes/?full=20261016" target="_blank" rel="noopener">OpenAI Release Notes：GPT-6 Luna inference residency in India, Japan, and Australia（2026年11月10日）</a></li><li><a href="https://platform.openai.com/docs/guides/your-data" target="_blank" rel="noopener">OpenAI API Documentation：Your data</a></li><li><a href="/blogs/blog360.html">MIRAINA：AIに仕事の判断を任せていい？</a></li></ul></div>
+            </div>
+            <div class="article-cta"><div class="cta-box"><h2 class="cta-title">社内資料を扱えるAI活用へ、最初の線引きをしませんか？</h2><p class="cta-text">情報の棚卸しから、利用ルール・確認フローの設計まで、<br>現場で続けられるAI活用を支援します。</p><a href="/contact.html" class="btn btn-black-fill">無料相談する</a></div></div>
+            <div class="article-editor"><div class="editor-header">この記事を監修した人</div><div class="editor-profile"><div class="editor-image"><img src="/images/shiba_yusaku.webp" alt="本記事の監修者 芝優作（MIRAINA）" loading="lazy" decoding="async"></div><div class="editor-info"><div class="editor-name">芝 優作 <span class="editor-role">MIRAINA代表 / AIコンサルタント</span></div><p class="editor-desc">中小企業向けに、業務効率化・AI導入支援・研修・RAGチャットボット開発を提供。九州大学大学院でLLMに関する研究にも従事。</p></div></div></div>
+            <div class="article-related"><h2 class="related-title">関連記事</h2><div class="related-grid"><a href="/blogs/blog360.html" class="related-card"><div class="related-img"><img src="/images/blogs_images/blog-card360.webp" alt="AIに仕事の判断を任せる方法" loading="lazy"></div><div class="related-content"><div class="related-date">2026.11.12</div><div class="related-text">AIに仕事の判断を任せていい？人が確認すべき3つの場面</div></div></a><a href="/blogs/blog354.html" class="related-card"><div class="related-img"><img src="/images/blogs_images/blog-card354.webp" alt="AI検索対策の方法" loading="lazy"></div><div class="related-content"><div class="related-date">2026.11.04</div><div class="related-text">AI検索対策｜AIに「おすすめ」を聞く人に選ばれる記事の3条件</div></div></a><a href="/blogs/blog342.html" class="related-card"><div class="related-img"><img src="/images/blogs_images/blog-card342.webp" alt="ChatGPTで調べるプロンプト" loading="lazy"></div><div class="related-content"><div class="related-date">2026.10.22</div><div class="related-text">ChatGPTで調べるプロンプト｜根拠を確かめる質問の書き方</div></div></a></div></div>
+        </article>
+    </main>
+    <footer class="footer"><div class="container footer-inner"><div class="footer-brand"><a href="/index.html"><p class="footer-brand-text">MIRAINA</p></a></div><div class="footer-menu"><ul class="footer-menu-list"><li><a href="/about.html">私たちについて</a></li><li><a href="/works.html">事例紹介</a></li><li><a href="/blogs.html">ブログ</a></li><li><a href="/contact.html">お問い合わせ</a></li><li><a href="/privacy_policy.html">プライバシーポリシー</a></li></ul></div></div><div class="footer-bottom"><p>© MIRAINA All Rights Reserved.</p></div></footer>
+    <script src="/js/common.js"></script>
+</body>
+</html>
