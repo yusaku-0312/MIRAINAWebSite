@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 366,
+      "title": "ChatGPT for Sales発表｜営業AIに顧客情報を渡す前の3つの確認",
+      "description": "ChatGPT for Sales発表をもとに、営業AIへ顧客情報を渡す前の対象範囲・権限・最終確認の3点と、商談準備に使えるプロンプトを紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card366.webp",
+      "alt": "ChatGPT for Salesで営業AIに顧客情報を渡す前の確認方法",
+      "link": "/blogs/blog366.html",
+      "date": "2026-11-18"
+    },
+    {
       "id": 365,
       "title": "OpenAI APIの国内処理が日本で開始｜社内資料を使う前の3つの確認",
       "description": "OpenAI APIの国内処理に関する発表をもとに、社内資料をAIで扱う前に確認したい対象範囲・契約・入力情報の3点と、確認用プロンプトを紹介します。",
