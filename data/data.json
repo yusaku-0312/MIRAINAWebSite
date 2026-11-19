@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 367,
+      "title": "ChatGPT音声入力の使い方｜話すだけで仕事を整理するプロンプト3選",
+      "description": "ChatGPT音声入力の使い方を解説。話したメモをタスク・確認事項・下書きに分けるプロンプト3選と、仕事で安全に使う確認方法を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card367.webp",
+      "alt": "ChatGPT音声入力で話したメモを仕事に整理する方法",
+      "link": "/blogs/blog367.html",
+      "date": "2026-11-19"
+    },
+    {
       "id": 366,
       "title": "ChatGPT for Sales発表｜営業AIに顧客情報を渡す前の3つの確認",
       "description": "ChatGPT for Sales発表をもとに、営業AIへ顧客情報を渡す前の対象範囲・権限・最終確認の3点と、商談準備に使えるプロンプトを紹介します。",
