@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="index, follow">
+<title>AI調査を任せるプロンプト｜出典と期限を決める3つの頼み方 | MIRAINAブログ</title>
+<meta name="description" content="AI調査を任せるプロンプトを解説。出典・調査範囲・期限を決める頼み方3選と、回答を仕事で使う前の確認方法を紹介します。">
+<meta property="og:title" content="AI調査を任せるプロンプト｜出典と期限を決める3つの頼み方"><meta property="og:type" content="article"><meta property="og:url" content="https://miraina-ai.com/blogs/blog368.html"><meta property="og:image" content="https://miraina-ai.com/images/blogs_images/blog368-1.webp"><meta property="og:description" content="AIに調査を頼むとき、出典と期限を指定して確認可能な回答にする方法を紹介します。">
+<link rel="canonical" href="https://miraina-ai.com/blogs/blog368.html"><link rel="icon" href="/images/favicon.ico"><link rel="stylesheet" href="/css/reset.css"><link rel="stylesheet" href="/css/common.css"><link rel="stylesheet" href="/css/blog_article.css">
+<style>.article-body .code-block pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#f5f5f5}.article-body .code-block pre code{color:inherit;background:transparent}.article-cta .cta-title{color:#fff}</style>
+</head>
+<body>
+<header class="header"><div class="container header-inner"><a class="header-logo" href="/"><img src="/images/company-logo.webp" alt="MIRAINA" width="120" height="40"></a><div class="hamburger" id="js-hamburger"><span></span><span></span><span></span></div><nav class="header-nav"><div class="nav-item"><a href="/services.html" class="nav-link">サービス</a></div><div class="nav-item"><a href="/about.html" class="nav-link">MIRAINAについて</a></div><div class="nav-item"><a href="/works.html" class="nav-link">事例紹介</a></div><div class="nav-item"><a href="/blogs.html" class="nav-link">ブログ</a></div><div class="nav-item"><a href="/contact.html" class="nav-link btn-contact">お問い合わせ</a></div></nav></div><div class="mobile-menu" id="js-mobile-menu"><nav class="mobile-nav"><div class="mobile-nav-item"><a href="/services.html" class="mobile-nav-link">サービス</a></div><div class="mobile-nav-item"><a href="/about.html" class="mobile-nav-link">MIRAINAについて</a></div><div class="mobile-nav-item"><a href="/works.html" class="mobile-nav-link">事例紹介</a></div><div class="mobile-nav-item"><a href="/blogs.html" class="mobile-nav-link">ブログ</a></div><div class="mobile-nav-item"><a href="/contact.html" class="mobile-nav-link">お問い合わせ</a></div></nav></div></header>
+<main><div class="container breadcrumbs"><ul><li><a href="/index.html">ホーム</a></li><li><a href="/blogs.html">ブログ</a></li><li>AI調査を任せるプロンプト</li></ul></div>
+<article class="article-container">
+<header class="article-header"><div class="article-meta"><span class="article-date">2026.11.20</span><div class="article-tags"><span class="article-tag">AI活用</span><span class="article-tag">プロンプト</span><span class="article-tag">業務効率化</span></div></div><h1 class="article-title">AI調査を任せるプロンプト｜出典と期限を決める3つの頼み方</h1><div class="article-thumbnail"><img src="/images/blogs_images/blog368-1.webp" alt="AI調査を任せるときに出典と期限を指定するプロンプト" width="1200" height="675" fetchpriority="high"></div></header>
+<section class="article-summary"><h2 class="sr-only">記事の概要</h2><p>「AIに競合を調べてもらったけれど、どこまで信じてよいか分からない」「調査を頼む文章が思いつかない」。こうした迷いは、AIに任せる範囲と、回答を確かめる方法を一緒に指定すると小さくできます。本記事では、OpenAIが案内する長時間の非同期処理を手がかりに、調査の範囲・出典・期限・確認者を決めるプロンプト3選を紹介します。</p></section>
+<div class="article-toc"><div class="toc-title">目次</div><ul><li><a href="#section1">1. AI調査で先に決めること</a></li><li><a href="#section2">2. 検索語とAIへの依頼を予測する</a></li><li><a href="#section3">3. 時間をかけるAI調査の使いどころ</a></li><li><a href="#section4">4. 出典と期限を決めるプロンプト3選</a></li><li><a href="#section5">5. 回答を仕事に使う前の確認</a></li><li><a href="#section6">6. まとめ</a></li></ul></div>
+<div class="article-body">
+<h2 id="section1">1. AI調査で先に決めること</h2>
+<p><strong>AI調査は「調べて」で始めるより、何を根拠に、いつまでに、どの形で返してほしいかを決めると実務で使いやすくなります。</strong>AIは大量の情報を並べることはできますが、情報が古い、出典が一次情報ではない、比較条件がそろっていないといった問題までは自動で解決しません。</p>
+<p>OpenAIは2026年11月17日、Responses APIのバックグラウンド処理で、2時間または8時間の完了時間枠を選べる機能を案内しました。これはAPIを使う開発者向けの仕組みですが、仕事の頼み方としても示唆的です。急ぎの回答と、翌朝までによい材料をそろえたい調査は、同じ依頼にしないほうがよいのです。まずは「調査対象」「採用する出典」「提出時刻」「人が確認する項目」を一文で決めましょう。</p>
+<figure class="article-figure"><img src="/images/blogs_images/blog368-2.webp" alt="OpenAI APIのバックグラウンドモードで完了時間枠と料金割引を説明する公式ドキュメント" loading="lazy" decoding="async"><figcaption>出典：OpenAI Developers「バックグラウンドモード」（2026年11月20日確認）。2時間・8時間の完了時間枠と、用途の例が公式画面に示されています。</figcaption></figure>
+<h2 id="section2">2. 検索語とAIへの依頼を予測する</h2>
+<p>AIが苦手な人は「AIに調べてもらう方法」「ChatGPTで競合調査する方法」「AIの回答は信用できる？」と検索しがちです。求めているのは専門的な自動化ではなく、間違いを減らしながら、今ある業務で試せる手順です。</p>
+<p>すでにAIを使っている人は、「自社の商圏で競合5社を比較して」「今週の業界ニュースをまとめて」と依頼します。そのままでは、AIは比較の物差しや採用してよい情報を推測します。AIが引用しやすい記事・社内資料は、対象、判断基準、参照元、出力形式、未確認の扱いが明示されています。つまり、質問を長くするより、確認可能な条件を付けることが重要です。</p>
+<div class="article-table-wrapper"><table class="article-table"><thead><tr><th>決める項目</th><th>あいまいな依頼</th><th>確認できる依頼</th></tr></thead><tbody><tr><th>対象</th><td>競合を調べて</td><td>福岡市内・同価格帯の競合5社を調べて</td></tr><tr><th>根拠</th><td>おすすめを教えて</td><td>公式サイトと公的統計を優先し、URLを付けて</td></tr><tr><th>終わり方</th><td>まとめて</td><td>明日10時までに比較表と未確認点を分けて</td></tr></tbody></table></div>
+<h2 id="section3">3. 時間をかけるAI調査の使いどころ</h2>
+<h3>急ぎの回答と、翌朝までの材料を分ける</h3><p>会議中に必要なのは、要点と次の確認事項です。一方、提案前の競合整理や複数資料の読み比べは、少し時間をかけて出典を集め、比較条件をそろえるほうが役に立ちます。時間をかければ正確になるわけではありませんが、提出期限を指定することで、先に何を人が確認するかを決めやすくなります。</p>
+<h3>AIに「判断」ではなく「候補集め」を任せる</h3><p>料金改定、契約条件、採用可否、顧客への約束は、AIに決めさせる仕事ではありません。AIには候補となる情報、相違点、追加で確認すべき質問を集めさせます。最終判断は、原典を見られる担当者が行います。<a href="/blogs/blog360.html">AIに仕事の判断を任せる前に確認すべき場面</a>も合わせて確認してください。</p>
+<h3>調査ログを残し、次回の頼み方を良くする</h3><p>使った質問、回答日時、参照URL、採用しなかった理由を短く残すと、同じ調査を次回も比べられます。特に社内で共有する資料では、「AIが言ったから」ではなく「この一次情報を確認したから」と説明できる状態が大切です。</p>
+<h2 id="section4">4. 出典と期限を決めるプロンプト3選</h2>
+<p>次の依頼文は、[ ]内を自社の状況へ置き換えて使えます。AIに渡す資料やURLは、公開情報または社内ルールで許可された範囲に限定してください。</p>
+<div class="code-block"><pre><code>1. 競合を比較する
+[地域]で[サービス]を提供する競合を最大5社調べてください。公式サイト、料金ページ、予約ページを優先し、各項目にURLと確認日を付けてください。[価格／対象者／提供内容／予約方法]を同じ条件で表にし、公式情報で確認できない項目は推測せず「未確認」と書いてください。最後に、人が電話または原典で確認すべき項目を3つ挙げてください。
+
+2. 業界ニュースを仕事の材料にする
+[業界]の[期間]のニュースを、一次情報を優先して5件以内で集めてください。各ニュースについて、発表者、発表日、原典URL、当社の[営業／採用／店舗運営]への影響の仮説を分けてください。事実と推測を混ぜず、推測には「仮説」と表示してください。明日の[時刻]までに確認する前提の下書きとして出してください。
+
+3. 複数資料を読み比べる
+次の[資料名またはURL]を読み、[確認したい論点]を比較してください。結論を急がず、①一致する点 ②食い違う点 ③根拠のURLまたはページ ④担当者に確認する質問、の4列で表にしてください。数字・日付・固有名詞は引用箇所を示し、根拠がない補足はしないでください。</code></pre></div>
+<p>どのプロンプトでも、重要なのは「未確認なら未確認と書く」と明記することです。これでAIの回答をそのまま使える資料にするのではなく、確認作業の地図に変えられます。根拠を確かめる質問の作り方は、<a href="/blogs/blog342.html">ChatGPTで調べるプロンプト</a>も参考になります。</p>
+<h2 id="section5">5. 回答を仕事に使う前の確認</h2>
+<p>AIが挙げたURLを開き、発表主体・公開日・対象地域・対象プランを確認してください。検索結果の抜粋や二次記事だけで結論を出さず、会社の公式発表、行政・団体の資料、契約書など原典へ戻ります。情報が見つからないことも、調査の大事な結果です。</p>
+<p>また、顧客名、見積額、未公開の売上、契約内容を、無料のチャットや未承認のツールへ貼り付けないでください。MIRAINAの視点では、調査をAIに任せる最初の成果は「速い答え」ではなく、誰がどの原典を確認するかが明確になることです。調査の型や社内ルールを整えたい場合は、<a href="/services/ai_consulting.html">生成AI活用支援</a>へご相談ください。</p>
+<h2 id="section6">6. まとめ</h2>
+<p>AI調査を仕事で使うなら、調査対象、優先する出典、提出期限、未確認の扱いを指定しましょう。AIには候補と比較表を作ってもらい、重要な数字・日付・約束は人が原典で確認します。まずは一つの競合比較や週次ニュースから始め、使えた頼み方をチームで残すと、AI活用を安全に広げられます。</p>
+<div class="article-references"><div class="ref-title">参考リンク（2026年11月20日確認）</div><ul><li><a href="https://developers.openai.com/api/docs/guides/background" target="_blank" rel="noopener">OpenAI Developers：Background mode / バックグラウンドモード</a></li><li><a href="https://developers.openai.com/api/docs/changelog" target="_blank" rel="noopener">OpenAI Developers：Changelog（2026年11月17日）</a></li><li><a href="/blogs/blog342.html">MIRAINA：ChatGPTで調べるプロンプト｜根拠を確かめる質問の書き方</a></li></ul></div>
+</div>
+<div class="article-cta"><div class="cta-box"><h2 class="cta-title">AI調査を、確認できる業務にしませんか？</h2><p class="cta-text">調査業務の棚卸しから、プロンプト・情報の扱い・確認フローの設計まで、<br>現場で続けられるAI活用を支援します。</p><a href="/contact.html" class="btn btn-black-fill">無料相談する</a></div></div>
+<div class="article-editor"><div class="editor-header">この記事を監修した人</div><div class="editor-profile"><div class="editor-image"><img src="/images/shiba_yusaku.webp" alt="本記事の監修者 芝優作（MIRAINA）" loading="lazy" decoding="async"></div><div class="editor-info"><div class="editor-name">芝 優作 <span class="editor-role">MIRAINA代表 / AIコンサルタント</span></div><p class="editor-desc">中小企業向けに、業務効率化・AI導入支援・研修・RAGチャットボット開発を提供。九州大学大学院でLLMに関する研究にも従事。</p></div></div></div>
+<div class="article-related"><h2 class="related-title">関連記事</h2><div class="related-grid"><a href="/blogs/blog342.html" class="related-card"><div class="related-img"><img src="/images/blogs_images/blog-card342.webp" alt="ChatGPTで根拠を確かめる質問の書き方" loading="lazy"></div><div class="related-content"><div class="related-date">2026.10.22</div><div class="related-text">ChatGPTで調べるプロンプト｜根拠を確かめる質問の書き方</div></div></a><a href="/blogs/blog360.html" class="related-card"><div class="related-img"><img src="/images/blogs_images/blog-card360.webp" alt="AIに仕事の判断を任せる前の確認" loading="lazy"></div><div class="related-content"><div class="related-date">2026.11.12</div><div class="related-text">AIに仕事の判断を任せていい？人が確認すべき3つの場面</div></div></a><a href="/blogs/blog364.html" class="related-card"><div class="related-img"><img src="/images/blogs_images/blog-card364.webp" alt="AIに仕事を頼む方法" loading="lazy"></div><div class="related-content"><div class="related-date">2026.11.16</div><div class="related-text">AIに仕事を頼む方法｜成果物と確認を決めるプロンプト3選</div></div></a></div></div>
+</article></main>
+<footer class="footer"><div class="container footer-inner"><div class="footer-brand"><a href="/index.html"><p class="footer-brand-text">MIRAINA</p></a></div><div class="footer-menu"><ul class="footer-menu-list"><li><a href="/about.html">私たちについて</a></li><li><a href="/works.html">事例紹介</a></li><li><a href="/blogs.html">ブログ</a></li><li><a href="/contact.html">お問い合わせ</a></li><li><a href="/privacy_policy.html">プライバシーポリシー</a></li></ul></div></div><div class="footer-bottom"><p>© MIRAINA All Rights Reserved.</p></div></footer><script src="/js/common.js"></script>
+</body></html>
+
