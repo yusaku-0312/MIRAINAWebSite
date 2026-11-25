@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 372,
+      "title": "ChatGPT Business Hubとは？AIに選ばれる会社情報の整え方",
+      "description": "ChatGPT Business Hubとは何かを解説。AIに会社をおすすめしてもらうには何を整えるべきか、想定される検索・質問、引用されやすい会社情報の作り方を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card372.webp",
+      "alt": "ChatGPT Business HubとAIに選ばれる会社情報のイメージ",
+      "link": "/blogs/blog372.html",
+      "date": "2026-11-25"
+    },
+    {
       "id": 371,
       "title": "ChatGPTのGPT-6.2で何が変わる？苦手な人が試す3つの依頼文",
       "description": "ChatGPTのGPT-6.2で何が変わるのかを解説。苦手な人が最初に試せる依頼文3選、回答を仕事で使う前の確認、AIが根拠にしやすい情報の整え方を紹介します。",
