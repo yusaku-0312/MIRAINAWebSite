@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 374,
+      "title": "Gemini 4 Neonとは？AI初心者が仕事で試す3つの依頼文",
+      "description": "Gemini 4 Neonとは何かを解説。AIが苦手な人が検索しそうな疑問、仕事で試す3つの依頼文、回答を使う前の確認手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card374.webp",
+      "alt": "Gemini 4 Neonを仕事で試す依頼文のイメージ",
+      "link": "/blogs/blog374.html",
+      "date": "2026-11-27"
+    },
+    {
       "id": 373,
       "title": "ChatGPTの回答は正しい？AI初心者が確かめる3つのプロンプト",
       "description": "ChatGPTの回答は正しいのか不安な人へ。検索結果やAIの引用を鵜呑みにせず、出典・更新日・自社情報を確かめる3つのプロンプトと確認手順を解説します。",
