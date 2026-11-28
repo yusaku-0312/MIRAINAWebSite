@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 375,
+      "title": "ChatGPT Business Agentとは？問い合わせ対応を始める前の3つの確認",
+      "description": "ChatGPT Business Agentとは何かを解説。AIで問い合わせ対応を始める前に、対象範囲、回答の根拠、公開前テストを確認する3つの手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card375.webp",
+      "alt": "ChatGPT Business Agentで問い合わせ対応を始める前の確認事項",
+      "link": "/blogs/blog375.html",
+      "date": "2026-11-28"
+    },
+    {
       "id": 374,
       "title": "Gemini 4 Neonとは？AI初心者が仕事で試す3つの依頼文",
       "description": "Gemini 4 Neonとは何かを解説。AIが苦手な人が検索しそうな疑問、仕事で試す3つの依頼文、回答を使う前の確認手順を紹介します。",
