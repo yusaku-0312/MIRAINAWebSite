@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 376,
+      "title": "GPT-6.2 AstraとSolの違い｜仕事で選ぶ3つの基準",
+      "description": "GPT-6.2 AstraとSolの違いを解説。資料作成・定型業務・開発でどちらを選ぶか、AI初心者でも試せる依頼文と確認手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card376.webp",
+      "alt": "GPT-6.2 AstraとSolを仕事で使い分けるイメージ",
+      "link": "/blogs/blog376.html",
+      "date": "2026-11-29"
+    },
+    {
       "id": 375,
       "title": "ChatGPT Business Agentとは？問い合わせ対応を始める前の3つの確認",
       "description": "ChatGPT Business Agentとは何かを解説。AIで問い合わせ対応を始める前に、対象範囲、回答の根拠、公開前テストを確認する3つの手順を紹介します。",
