@@ -109,6 +109,10 @@ MIRAINAは、AI導入で「週休4日制」が当たり前になる未来を九�
   - **更新日**: 2026.11.29
   - **概要**: GPT-6.2 AstraとSolの違いをもとに、資料作成・定型業務・開発での選び方と、AIを安全に試す確認手順を解説します。
 
+- [OpenAIのHealthcare model configurations発表｜医療情報をAIで調べる前の3つの確認](https://miraina-ai.com/blogs/blog377.html)
+  - **更新日**: 2026.11.30
+  - **概要**: Healthcare model configurations発表をもとに、医療情報をAIで調べるときの根拠・個人情報・最終判断の確認を解説します。
+
 - [ChatGPT Business Agentとは？問い合わせ対応を始める前の3つの確認](https://miraina-ai.com/blogs/blog375.html)
   - **更新日**: 2026.11.28
   - **概要**: ChatGPT Business Agentを手がかりに、AIへ問い合わせ対応を任せる前の対象範囲、回答の根拠、公開前テストの確認手順を解説します。

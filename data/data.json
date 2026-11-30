@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 377,
+      "title": "OpenAIのHealthcare model configurations発表｜医療情報をAIで調べる前の3つの確認",
+      "description": "OpenAIのHealthcare model configurations発表をもとに、医療情報をAIで調べる前に確認したい根拠・個人情報・最終判断の3点を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card377.webp",
+      "alt": "Healthcare model configurationsを使う前の確認事項のイメージ",
+      "link": "/blogs/blog377.html",
+      "date": "2026-11-30"
+    },
+    {
       "id": 376,
       "title": "GPT-6.2 AstraとSolの違い｜仕事で選ぶ3つの基準",
       "description": "GPT-6.2 AstraとSolの違いを解説。資料作成・定型業務・開発でどちらを選ぶか、AI初心者でも試せる依頼文と確認手順を紹介します。",
