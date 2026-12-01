@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 378,
+      "title": "OpenAI画像生成APIの旧モデル終了｜止まる前に確認する3つのこと",
+      "description": "OpenAI画像生成APIの旧モデル終了を受け、利用中のモデル・置き換え先・公開前テストを確認する3つの手順を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card378.webp",
+      "alt": "OpenAI画像生成APIの旧モデル終了前に確認する項目のイメージ",
+      "link": "/blogs/blog378.html",
+      "date": "2026-12-01"
+    },
+    {
       "id": 377,
       "title": "OpenAIのHealthcare model configurations発表｜医療情報をAIで調べる前の3つの確認",
       "description": "OpenAIのHealthcare model configurations発表をもとに、医療情報をAIで調べる前に確認したい根拠・個人情報・最終判断の3点を解説します。",
