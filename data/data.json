@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 380,
+      "title": "AWS Contextとは？AIエージェントの回答を確認できるようにする3つの準備",
+      "description": "AWS Contextとは何かを解説。AIエージェントが社内データを参照するときに、用語・権限・根拠を確認できるようにする3つの準備を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card380.webp",
+      "alt": "AWS Contextを使う前に確認したい3つの準備のイメージ",
+      "link": "/blogs/blog380.html",
+      "date": "2026-12-03"
+    },
+    {
       "id": 379,
       "title": "AIエージェント導入前に決める3つのこと｜OpenAI×AWSの新機能から学ぶ",
       "description": "AIエージェント導入前に決めるべき、任せる仕事・実行環境・確認者の3点を、OpenAIとAWSのManaged Agentsを例に解説します。",
