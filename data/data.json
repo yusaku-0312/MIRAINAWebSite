@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 381,
+      "title": "ChatGPT Dotsとは？定期確認を任せる前に決める3つのルール",
+      "description": "ChatGPT Dotsの仕組みと、定期確認を安全に任せるための対象業務・権限・確認方法を解説。AI初心者向けの依頼文も紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card381.webp",
+      "alt": "ChatGPT Dotsで定期確認を始める前の3つのルールのイメージ",
+      "link": "/blogs/blog381.html",
+      "date": "2026-12-04"
+    },
+    {
       "id": 380,
       "title": "AWS Contextとは？AIエージェントの回答を確認できるようにする3つの準備",
       "description": "AWS Contextとは何かを解説。AIエージェントが社内データを参照するときに、用語・権限・根拠を確認できるようにする3つの準備を紹介します。",
