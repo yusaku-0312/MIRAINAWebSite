@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 382,
+      "title": "OpenAIとAWSの提携拡大｜既存のクラウド環境でAIを始める3つの判断",
+      "description": "OpenAIとAWSの提携拡大をもとに、既存のクラウド環境でAIを始める際の利用場所・任せる仕事・確認の3つの判断を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card382.webp",
+      "alt": "OpenAIとAWSの提携拡大をきっかけにAI導入を考えるイメージ",
+      "link": "/blogs/blog382.html",
+      "date": "2026-12-05"
+    },
+    {
       "id": 381,
       "title": "ChatGPT Dotsとは？定期確認を任せる前に決める3つのルール",
       "description": "ChatGPT Dotsの仕組みと、定期確認を安全に任せるための対象業務・権限・確認方法を解説。AI初心者向けの依頼文も紹介します。",
