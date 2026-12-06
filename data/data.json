@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 383,
+      "title": "AI文章透かしをOpenAIがEUで導入｜発信前に確認したい3つのこと",
+      "description": "AI文章透かしをOpenAIがEUの対象出力へ導入した発表をもとに、発信者が確認したい対象範囲・表示の考え方・事実確認の3点を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card383.webp",
+      "alt": "AI文章透かしと発信前の確認ポイントのイメージ",
+      "link": "/blogs/blog383.html",
+      "date": "2026-12-06"
+    },
+    {
       "id": 382,
       "title": "OpenAIとAWSの提携拡大｜既存のクラウド環境でAIを始める3つの判断",
       "description": "OpenAIとAWSの提携拡大をもとに、既存のクラウド環境でAIを始める際の利用場所・任せる仕事・確認の3つの判断を解説します。",
