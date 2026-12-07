@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 384,
+      "title": "OpenAIとSalesforceが連携拡張｜営業・マーケ業務で確認したい3つのこと",
+      "description": "OpenAIとSalesforceの連携拡張をもとに、営業・マーケティング業務でAIを使う前に確認したい権限・承認・任せる範囲の3点を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card384.webp",
+      "alt": "OpenAIとSalesforceの連携拡張を営業・マーケティングで活用するイメージ",
+      "link": "/blogs/blog384.html",
+      "date": "2026-12-07"
+    },
+    {
       "id": 383,
       "title": "AI文章透かしをOpenAIがEUで導入｜発信前に確認したい3つのこと",
       "description": "AI文章透かしをOpenAIがEUの対象出力へ導入した発表をもとに、発信者が確認したい対象範囲・表示の考え方・事実確認の3点を解説します。",
