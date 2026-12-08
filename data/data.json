@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 385,
+      "title": "GPT-5.6 Sol終了予定｜ChatGPT・Codexで今確認したい3つのこと",
+      "description": "GPT-5.6 Sol終了予定の発表をもとに、ChatGPT・Codex利用者が確認したい対象範囲、仕事の引き継ぎ、回答品質の3点を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card385.webp",
+      "alt": "GPT-5.6 Solの終了予定に備えてAI利用環境を確認するイメージ",
+      "link": "/blogs/blog385.html",
+      "date": "2026-12-08"
+    },
+    {
       "id": 384,
       "title": "OpenAIとSalesforceが連携拡張｜営業・マーケ業務で確認したい3つのこと",
       "description": "OpenAIとSalesforceの連携拡張をもとに、営業・マーケティング業務でAIを使う前に確認したい権限・承認・任せる範囲の3点を解説します。",
