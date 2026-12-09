@@ -3461,6 +3461,15 @@
       "alt": "新規クライアント契約後のプロジェクト環境構築を自動化した自社事例のキービジュアル",
       "link": "/works/work022.html",
       "date": "2026-09-20"
+    },
+    {
+      "id": 23,
+      "title": "【自社事例】AIショートドラマ制作を約9割自動化し、検定のInstagram集客に活用",
+      "description": "生成AIみんなの検定の集客にAIショートドラマを活用。制作工程の約9割を自動化し、「体育祭の写真」はInstagramで公開後24時間に655,256回再生されました。",
+      "thumbnail": "/images/works_images/work-card023.webp",
+      "alt": "AIショートドラマ制作の約9割を自動化したMIRAINAの自社事例",
+      "link": "/works/work023.html",
+      "date": "2026-12-08"
     }
   ]
 }
