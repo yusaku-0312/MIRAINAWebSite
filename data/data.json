@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 386,
+      "title": "ChatGPT Dotsのメール機能｜仕事を任せる前に確認したい3つのこと",
+      "description": "ChatGPT Dotsのメール機能を安全に使い始めるために、送れる人・返信先・確認方法の3点と、メールで使える依頼文を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card386.webp",
+      "alt": "ChatGPT Dotsのメール機能で仕事を依頼するイメージ",
+      "link": "/blogs/blog386.html",
+      "date": "2026-12-09"
+    },
+    {
       "id": 385,
       "title": "GPT-5.6 Sol終了予定｜ChatGPT・Codexで今確認したい3つのこと",
       "description": "GPT-5.6 Sol終了予定の発表をもとに、ChatGPT・Codex利用者が確認したい対象範囲、仕事の引き継ぎ、回答品質の3点を解説します。",

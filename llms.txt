@@ -1,3 +1,4 @@
+Running node v24.22.1 (npm v11.19.1)
 # MIRAINA（ミライナ）
 > MIRAINAは、生成AI・LLM活用による業務効率化支援、AI人材育成、AI開発、LLMO分析、保護者向けのAIリテラシー教育「生成AIみんなの検定」を提供する福岡発のAI活用支援事業です。中小企業を中心に、AI導入の企画・実装・定着まで伴走します。
 
@@ -144,6 +145,10 @@ MIRAINAは、AI導入で「週休4日制」が当たり前になる未来を九�
 - [GPT-5.6 Sol終了予定｜ChatGPT・Codexで今確認したい3つのこと](https://miraina-ai.com/blogs/blog385.html)
   - **更新日**: 2026.12.08
   - **概要**: GPT-5.6 Sol終了予定を手がかりに、ChatGPT・Codexで利用画面、引き継ぐ仕事、回答品質を確認する方法を解説します。
+- [ChatGPT Dotsのメール機能｜仕事を任せる前に確認したい3つのこと](https://miraina-ai.com/blogs/blog386.html)
+  - **更新日**: 2026.12.09
+  - **概要**: ChatGPT Dotsのメール機能で、送信者・返信先・確認方法を決め、メール業務を安全に任せ始める方法を解説します。
+
 
 - [ChatGPT Business Agentとは？問い合わせ対応を始める前の3つの確認](https://miraina-ai.com/blogs/blog375.html)
   - **更新日**: 2026.11.28
