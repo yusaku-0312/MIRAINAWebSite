@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 387,
+      "title": "マツダ×OpenAIのAI設計事例｜仕事を任せる前に決める3つのこと",
+      "description": "AI設計事例としてマツダとOpenAIの発表をもとに、AIへ仕事を任せる前に決めたい制約・検証・判断者の3点を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card387.webp",
+      "alt": "AI設計事例から学ぶ、AIに仕事を任せる前の3つの確認ポイント",
+      "link": "/blogs/blog387.html",
+      "date": "2026-12-10"
+    },
+    {
       "id": 386,
       "title": "ChatGPT Dotsのメール機能｜仕事を任せる前に確認したい3つのこと",
       "description": "ChatGPT Dotsのメール機能を安全に使い始めるために、送れる人・返信先・確認方法の3点と、メールで使える依頼文を解説します。",
