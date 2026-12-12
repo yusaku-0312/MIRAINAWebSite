@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 389,
+      "title": "GPT-6.3 Astraが登場｜AI業務を切り替える前に確認したい3つのこと",
+      "description": "GPT-6.3 Astraの発表をもとに、AI業務を切り替える前に確認したい新機能・費用・安全な試し方を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card389.webp",
+      "alt": "GPT-6.3 Astraを業務で安全に試すイメージ",
+      "link": "/blogs/blog389.html",
+      "date": "2026-12-12"
+    },
+    {
       "id": 388,
       "title": "AIの電力・水使用量｜仕事で使う前に確認したい3つの数字",
       "description": "AIの電力・水使用量をOpenAIの2026年12月発表をもとに解説。測定範囲、数字の見方、業務で比較したい効果を紹介します。",
