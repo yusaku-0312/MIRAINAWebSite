@@ -167,6 +167,10 @@ MIRAINAは、AI導入で「週休4日制」が当たり前になる未来を九�
   - **更新日**: 2026.12.12
   - **概要**: GPT-6.3 Astraの新機能・費用・設定差分を整理し、既存のAI業務を小さく安全に試す方法を解説します。
 
+- [ChatGPTに自社情報を正しく表示する方法｜Business Hubの始め方](https://miraina-ai.com/blogs/blog390.html)
+  - **更新日**: 2026.12.13
+  - **概要**: Business Hubで自社情報を管理する前に、申請できる条件、正しい会社情報のそろえ方、継続的な更新フローを解説します。
+
 - [ChatGPT Business Agentとは？問い合わせ対応を始める前の3つの確認](https://miraina-ai.com/blogs/blog375.html)
   - **更新日**: 2026.11.28
   - **概要**: ChatGPT Business Agentを手がかりに、AIへ問い合わせ対応を任せる前の対象範囲、回答の根拠、公開前テストの確認手順を解説します。

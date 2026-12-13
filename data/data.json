@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 390,
+      "title": "ChatGPTに自社情報を正しく表示する方法｜Business Hubの始め方",
+      "description": "ChatGPTに自社情報を正しく表示するためのBusiness Hubの始め方を解説。確認・更新できる情報、申請前にそろえる項目、誤解しやすい注意点を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card390.webp",
+      "alt": "ChatGPTに自社情報を正しく表示するためのBusiness Hubの始め方",
+      "link": "/blogs/blog390.html",
+      "date": "2026-12-13"
+    },
+    {
       "id": 389,
       "title": "GPT-6.3 Astraが登場｜AI業務を切り替える前に確認したい3つのこと",
       "description": "GPT-6.3 Astraの発表をもとに、AI業務を切り替える前に確認したい新機能・費用・安全な試し方を解説します。",
