@@ -1,4 +1,3 @@
-Running node v24.22.1 (npm v11.19.1)
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
@@ -18,6 +17,9 @@ Running node v24.22.1 (npm v11.19.1)
   </url>
   <url>
     <loc>https://miraina-ai.com/services/ai_develop.html</loc>
+  </url>
+  <url>
+    <loc>https://miraina-ai.com/services/ai_short_drama.html</loc>
   </url>
   <url>
     <loc>https://miraina-ai.com/services/ai_minna_kentei.html</loc>
@@ -1184,4 +1186,5 @@ Running node v24.22.1 (npm v11.19.1)
   <url><loc>https://miraina-ai.com/blogs/blog388.html</loc></url>
   <url><loc>https://miraina-ai.com/blogs/blog389.html</loc></url>
   <url><loc>https://miraina-ai.com/blogs/blog390.html</loc></url>
+  <url><loc>https://miraina-ai.com/blogs/blog391.html</loc></url>
 </urlset>

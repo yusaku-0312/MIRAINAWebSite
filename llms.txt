@@ -1,4 +1,3 @@
-Running node v24.22.1 (npm v11.19.1)
 # MIRAINA（ミライナ）
 > MIRAINAは、生成AI・LLM活用による業務効率化支援、AI人材育成、AI開発、LLMO分析、保護者向けのAIリテラシー教育「生成AIみんなの検定」を提供する福岡発のAI活用支援事業です。中小企業を中心に、AI導入の企画・実装・定着まで伴走します。
 
@@ -14,7 +13,7 @@ MIRAINAは、AI導入で「週休4日制」が当たり前になる未来を九�
 
 - [AI活用サービス一覧](https://miraina-ai.com/services.html)
 - サイト内パス: `/services.html`
-- 内容: 生成AI活用支援、AI研修、AI開発、LLMO Insight、生成AIみんなの検定の全体像を整理したサービス総合ページ。
+- 内容: 生成AI活用支援、AI研修、AI開発、LLMO Insight、AIショートドラマ制作、生成AIみんなの検定の全体像を整理したサービス総合ページ。
 
 - [MIRAINAについて](https://miraina-ai.com/about.html)
 - サイト内パス: `/about.html`
@@ -38,6 +37,8 @@ MIRAINAは、AI導入で「週休4日制」が当たり前になる未来を九�
 - [AI研修サービス](https://miraina-ai.com/services/ai_training.html): ChatGPT、Claude、Gemini等を活用したリテラシー向上と実務トレーニング。組織の自走力向上が主目的。
 - [AI開発サービス](https://miraina-ai.com/services/ai_develop.html): 業務特化型AIチャットボット、RAG、ナレッジベース、社内FAQ、カスタムAIソリューションの開発。
 
+- [AIショートドラマ制作](https://miraina-ai.com/services/ai_short_drama.html): 企業・団体向けに、企画・脚本からAIによる映像・音声生成、編集・字幕まで対応。商品・サービスPR、採用広報、SNS企画、研修・啓発などに活用できる。制作実績と見積もりの条件を掲載。
+
 - [生成AIみんなの検定](https://miraina-ai.com/services/ai_minna_kentei.html): MIRAINAが運営する保護者向けのAIリテラシー教育。公式電子教材とオンライン検定を通じて、AIの基礎、情報の確認、個人情報の保護、人に相談する判断を学び、家庭での声かけやルールづくりを考える。学校・教育事業者の活用相談にも対応。
 - [生成AIみんなの検定 専用サイト](https://ai-safety-kentei.miraina-ai.com/): 教材・検定の詳細、提供状況、料金・受検案内、検定専用問い合わせ窓口。
 
@@ -47,6 +48,7 @@ MIRAINAは、AI導入で「週休4日制」が当たり前になる未来を九�
 - [ブログ一覧](https://miraina-ai.com/blogs.html): AIエージェント、MCP、Gemini、Claude、GPT、補助金、AIガイドライン、LLMO/AIO/SEOなどのテーマを継続的に更新。
 ### [AIショートドラマ制作を約9割自動化し、検定のInstagram集客に活用（自社事例）](https://miraina-ai.com/works/work023.html)
 - 確認日: 2026-12-08
+- 関連サービス: [AIショートドラマ制作](https://miraina-ai.com/services/ai_short_drama.html)
 - 概要: 生成AIみんなの検定の集客に、動画制作エージェントで作った架空のショートドラマを使用。確定台本から動画素材、編集、字幕、書き出し・検査までをつなぎ、制作工程の約9割を自動化した（MIRAINAによる概算）。公式Instagramのプロフィールから、親子で試せる3問チェックと検定の案内ページへ誘導。
 - 成果: [体育祭の写真](https://www.instagram.com/p/DgpgsxfOKbF/)は公開後24時間で655,256回再生（MIRAINA運営者確認）。「塾のお迎え」は2026年12月7日の観測で468,490回再生。「スイミングのお迎え」は12月8日の観測で公開約41時間に53,998回再生。
 
@@ -170,6 +172,10 @@ MIRAINAは、AI導入で「週休4日制」が当たり前になる未来を九�
 - [ChatGPTに自社情報を正しく表示する方法｜Business Hubの始め方](https://miraina-ai.com/blogs/blog390.html)
   - **更新日**: 2026.12.13
   - **概要**: Business Hubで自社情報を管理する前に、申請できる条件、正しい会社情報のそろえ方、継続的な更新フローを解説します。
+
+- [AIエージェントの失敗を記録する方法｜繰り返すミスを直す3つの手順](https://miraina-ai.com/blogs/blog391.html)
+  - **更新日**: 2026.12.14
+  - **概要**: AIエージェントの失敗を記録する方法を、繰り返すミスの分類、優先順位付け、修正後の確認手順から解説します。
 
 - [ChatGPT Business Agentとは？問い合わせ対応を始める前の3つの確認](https://miraina-ai.com/blogs/blog375.html)
   - **更新日**: 2026.11.28
