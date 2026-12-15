@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 392,
+      "title": "SkydiveでMac操作をAIに任せる前に確認したい3つのこと",
+      "description": "SkydiveでMac操作をAIに任せる前に、できること・必要な権限・安全な始め方を解説。画面共有と操作権限を渡す前の確認手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card392.webp",
+      "alt": "SkydiveでMac操作をAIに任せる前の確認ポイント",
+      "link": "/blogs/blog392.html",
+      "date": "2026-12-15"
+    },
+    {
       "id": 391,
       "title": "AIエージェントの失敗を記録する方法｜繰り返すミスを直す3つの手順",
       "description": "AIエージェントの失敗を記録する方法を解説。繰り返すミスの見つけ方、修正の優先順位、改善を確かめる手順を中小企業向けに紹介します。",
