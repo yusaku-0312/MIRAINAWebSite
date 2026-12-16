@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 393,
+      "title": "AIの回答を採用する前に確認したい3つのこと",
+      "description": "AIの回答を採用する前に、人が確認したい根拠・影響・説明責任の3点を解説。便利さを保ちながら、仕事の判断力を残す確認手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card393.webp",
+      "alt": "AIの回答を採用する前に確認する3つのポイント",
+      "link": "/blogs/blog393.html",
+      "date": "2026-12-16"
+    },
+    {
       "id": 392,
       "title": "SkydiveでMac操作をAIに任せる前に確認したい3つのこと",
       "description": "SkydiveでMac操作をAIに任せる前に、できること・必要な権限・安全な始め方を解説。画面共有と操作権限を渡す前の確認手順を紹介します。",
