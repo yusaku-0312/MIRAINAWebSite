@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 396,
+      "title": "Claude Sonnet 5.6の使い方｜無料版で始める仕事の依頼3選",
+      "description": "Claude Sonnet 5.6の使い方を初心者向けに解説。無料版での位置づけ、仕事で試せる依頼文3選、入力情報と回答の確認方法を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card396.webp",
+      "alt": "Claude Sonnet 5.6の使い方｜無料版で始める仕事の依頼3選",
+      "link": "/blogs/blog396.html",
+      "date": "2026-12-25"
+    },
+    {
       "id": 395,
       "title": "OpenAIのファインチューニング終了後に確認する3つのこと",
       "description": "OpenAIのセルフサービス・ファインチューニング終了後に確認すべき、既存モデルの利用、記録の保全、次の選択肢を中小企業向けに解説します。",
