@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 398,
+      "title": "GPT-5.6 Sol提供終了｜ChatGPTで確認したいこと",
+      "description": "GPT-5.6 Solの提供終了について、ChatGPT・Codex・APIの対象範囲と、仕事で使い続けるための確認手順を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card398.webp",
+      "alt": "GPT-5.6 Sol提供終了｜ChatGPTで確認したいこと",
+      "link": "/blogs/blog398.html",
+      "date": "2026-12-29"
+    },
+    {
       "id": 397,
       "title": "AIへの指示が伝わらない？勝手な判断を防ぐ確認方法",
       "description": "AIへの指示が伝わらないと感じたときに、依頼した条件とAIの仮定を分けて確認する方法を解説します。仕事で使える依頼文も紹介します。",
