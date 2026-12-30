@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 399,
+      "title": "Gemini in Chromeのスキルの使い方｜繰り返す指示を保存",
+      "description": "Gemini in Chromeのスキルの使い方を初心者向けに解説。繰り返す指示の保存、参考ファイル、自動適用と仕事で試す際の注意点を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card399.webp",
+      "alt": "Gemini in Chromeのスキルの使い方｜繰り返す指示を保存",
+      "link": "/blogs/blog399.html",
+      "date": "2026-12-30"
+    },
+    {
       "id": 398,
       "title": "GPT-5.6 Sol提供終了｜ChatGPTで確認したいこと",
       "description": "GPT-5.6 Solの提供終了について、ChatGPT・Codex・APIの対象範囲と、仕事で使い続けるための確認手順を解説します。",
@@ -324,18 +333,114 @@
       "link": "/blogs/blog363.html",
       "date": "2026-11-15"
     },
-    {"id":362,"title":"Geminiのタスク自動化が日本へ拡大｜予約・手配を任せる前の3つの確認","description":"Geminiのタスク自動化が日本へ拡大。予約・手配をAIに頼む前に確認したい範囲、承認、個人情報の3点と、仕事で使える依頼文を紹介します。","thumbnail":"/images/blogs_images/blog-card362.webp","alt":"Geminiのタスク自動化を予約や手配に使う前の確認方法","link":"/blogs/blog362.html","date":"2026-11-14"},
-    {"id":361,"title":"Google検索がGemini 4で刷新、AI回答に引用される情報の整え方","description":"Google検索のGemini 4更新をもとに、AI回答に引用される情報の整え方を解説。検索者・AI利用者の質問を予測し、店舗・中小企業が確認したい3つの情報を紹介します。","thumbnail":"/images/blogs_images/blog-card361.webp","alt":"Google検索のAI回答に引用される情報の整え方","link":"/blogs/blog361.html","date":"2026-11-13"},
-    {"id":360,"title":"AIに仕事の判断を任せていい？人が確認すべき3つの場面","description":"AIに仕事の判断を任せてよい範囲を解説。人が確認すべき3つの場面、根拠を示させるプロンプト、導入時の確認フローを中小企業向けに紹介します。","thumbnail":"/images/blogs_images/blog-card360.webp","alt":"AIに仕事の判断を任せる前に人が確認すべき3つの場面","link":"/blogs/blog360.html","date":"2026-11-12"},
-    {"id":359,"title":"ChatGPTでお店を探す人に選ばれる情報整備｜店舗向け3つの準備","description":"ChatGPTでお店を探す人に選ばれるための情報整備を解説。OpenAIの最新発表をもとに、店舗サイト・料金・予約情報を整える3つの準備を紹介します。","thumbnail":"/images/blogs_images/blog-card359.webp","alt":"ChatGPTでお店を探す人に選ばれる店舗情報の整え方","link":"/blogs/blog359.html","date":"2026-11-11"},
-    {"id":358,"title":"AIで店舗集客を考える方法｜地図情報を使うプロンプト3選","description":"AIで店舗集客を考える方法を解説。地図情報を使った企画づくりの質問例、AIが根拠にしやすい公式情報、公開前の確認手順を中小企業向けに紹介します。","thumbnail":"/images/blogs_images/blog-card358.webp","alt":"AIで店舗集客を考える地図情報プロンプト3選","link":"/blogs/blog358.html","date":"2026-11-10"},
-    {"id":357,"title":"AI脆弱性診断とは？中小企業が安全に始める3つの確認","description":"AI脆弱性診断とは何かを解説。OpenAIのGPT-6 Cyber発表を手がかりに、中小企業が自社のWebサイトやシステムを安全に確認する3つの手順と依頼文を紹介します。","thumbnail":"/images/blogs_images/blog-card357.webp","alt":"AI脆弱性診断を中小企業が安全に始める3つの確認","link":"/blogs/blog357.html","date":"2026-11-09"},
-    {"id":356,"title":"AIで競合調査する方法｜ChatGPTに聞くプロンプト3選","description":"AIで競合調査する方法を解説。ChatGPTに聞くプロンプト3選、AIが根拠にしやすい情報、比較表の確認手順を中小企業向けに紹介します。","thumbnail":"/images/blogs_images/blog-card356.webp","alt":"AIで競合調査を始めるためのChatGPTプロンプト3選","link":"/blogs/blog356.html","date":"2026-11-08"},
-    {"id":355,"title":"ChatGPT画像生成の使い方｜仕事で使えるプロンプト3選","description":"ChatGPT画像生成の使い方を解説。Images 2.6の発表を手がかりに、仕事で使えるプロンプト3選、修正依頼の伝え方、公開前の確認手順を紹介します。","thumbnail":"/images/blogs_images/blog-card355.webp","alt":"ChatGPT画像生成を仕事で使うためのプロンプト3選","link":"/blogs/blog355.html","date":"2026-11-07"},
-    {"id":354,"title":"AI検索対策｜AIに「おすすめ」を聞く人に選ばれる記事の3条件","description":"AI検索対策を解説。AIに「おすすめ」を聞く人の検索・質問を予測し、回答の根拠に選ばれやすい記事の3条件と情報整理の手順を紹介します。","thumbnail":"/images/blogs_images/blog-card354.webp","alt":"AI検索対策とAIにおすすめを聞く人に選ばれる記事の条件","link":"/blogs/blog354.html","date":"2026-11-04"},
-    {"id":353,"title":"AI画像の見分け方｜AIに聞く前の確認手順3つ","description":"AI画像の見分け方を解説。GoogleとOpenAIの検証機能を手がかりに、出所・検証シグナル・元情報を確認する手順と、仕事で使えるプロンプトを紹介します。","thumbnail":"/images/blogs_images/blog-card353.webp","alt":"AI画像の見分け方と確認手順","link":"/blogs/blog353.html","date":"2026-11-03"},
-    {"id":352,"title":"AIにパソコン操作を任せる方法｜仕事で使うプロンプト3選","description":"AIにパソコン操作を任せる方法を解説。GPT-6.1 Terraの発表を手がかりに、最初に任せる業務、仕事で使うプロンプト3選、承認と記録の設計を紹介します。","thumbnail":"/images/blogs_images/blog-card352.webp","alt":"AIにパソコン操作を任せる方法","link":"/blogs/blog352.html","date":"2026-11-02"},
-    {"id":351,"title":"Geminiで資料を作る方法｜ファイルを直接編集するプロンプト3選","description":"Geminiで資料を作る方法を解説。Googleの最新機能をもとに、文書・表・スライドの下書きから確認、修正までを進める初心者向けプロンプト3選を紹介します。","thumbnail":"/images/blogs_images/blog-card351.webp","alt":"Geminiで資料を作成しファイルを直接編集する方法","link":"/blogs/blog351.html","date":"2026-11-01"},
+    {
+      "id": 362,
+      "title": "Geminiのタスク自動化が日本へ拡大｜予約・手配を任せる前の3つの確認",
+      "description": "Geminiのタスク自動化が日本へ拡大。予約・手配をAIに頼む前に確認したい範囲、承認、個人情報の3点と、仕事で使える依頼文を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card362.webp",
+      "alt": "Geminiのタスク自動化を予約や手配に使う前の確認方法",
+      "link": "/blogs/blog362.html",
+      "date": "2026-11-14"
+    },
+    {
+      "id": 361,
+      "title": "Google検索がGemini 4で刷新、AI回答に引用される情報の整え方",
+      "description": "Google検索のGemini 4更新をもとに、AI回答に引用される情報の整え方を解説。検索者・AI利用者の質問を予測し、店舗・中小企業が確認したい3つの情報を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card361.webp",
+      "alt": "Google検索のAI回答に引用される情報の整え方",
+      "link": "/blogs/blog361.html",
+      "date": "2026-11-13"
+    },
+    {
+      "id": 360,
+      "title": "AIに仕事の判断を任せていい？人が確認すべき3つの場面",
+      "description": "AIに仕事の判断を任せてよい範囲を解説。人が確認すべき3つの場面、根拠を示させるプロンプト、導入時の確認フローを中小企業向けに紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card360.webp",
+      "alt": "AIに仕事の判断を任せる前に人が確認すべき3つの場面",
+      "link": "/blogs/blog360.html",
+      "date": "2026-11-12"
+    },
+    {
+      "id": 359,
+      "title": "ChatGPTでお店を探す人に選ばれる情報整備｜店舗向け3つの準備",
+      "description": "ChatGPTでお店を探す人に選ばれるための情報整備を解説。OpenAIの最新発表をもとに、店舗サイト・料金・予約情報を整える3つの準備を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card359.webp",
+      "alt": "ChatGPTでお店を探す人に選ばれる店舗情報の整え方",
+      "link": "/blogs/blog359.html",
+      "date": "2026-11-11"
+    },
+    {
+      "id": 358,
+      "title": "AIで店舗集客を考える方法｜地図情報を使うプロンプト3選",
+      "description": "AIで店舗集客を考える方法を解説。地図情報を使った企画づくりの質問例、AIが根拠にしやすい公式情報、公開前の確認手順を中小企業向けに紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card358.webp",
+      "alt": "AIで店舗集客を考える地図情報プロンプト3選",
+      "link": "/blogs/blog358.html",
+      "date": "2026-11-10"
+    },
+    {
+      "id": 357,
+      "title": "AI脆弱性診断とは？中小企業が安全に始める3つの確認",
+      "description": "AI脆弱性診断とは何かを解説。OpenAIのGPT-6 Cyber発表を手がかりに、中小企業が自社のWebサイトやシステムを安全に確認する3つの手順と依頼文を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card357.webp",
+      "alt": "AI脆弱性診断を中小企業が安全に始める3つの確認",
+      "link": "/blogs/blog357.html",
+      "date": "2026-11-09"
+    },
+    {
+      "id": 356,
+      "title": "AIで競合調査する方法｜ChatGPTに聞くプロンプト3選",
+      "description": "AIで競合調査する方法を解説。ChatGPTに聞くプロンプト3選、AIが根拠にしやすい情報、比較表の確認手順を中小企業向けに紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card356.webp",
+      "alt": "AIで競合調査を始めるためのChatGPTプロンプト3選",
+      "link": "/blogs/blog356.html",
+      "date": "2026-11-08"
+    },
+    {
+      "id": 355,
+      "title": "ChatGPT画像生成の使い方｜仕事で使えるプロンプト3選",
+      "description": "ChatGPT画像生成の使い方を解説。Images 2.6の発表を手がかりに、仕事で使えるプロンプト3選、修正依頼の伝え方、公開前の確認手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card355.webp",
+      "alt": "ChatGPT画像生成を仕事で使うためのプロンプト3選",
+      "link": "/blogs/blog355.html",
+      "date": "2026-11-07"
+    },
+    {
+      "id": 354,
+      "title": "AI検索対策｜AIに「おすすめ」を聞く人に選ばれる記事の3条件",
+      "description": "AI検索対策を解説。AIに「おすすめ」を聞く人の検索・質問を予測し、回答の根拠に選ばれやすい記事の3条件と情報整理の手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card354.webp",
+      "alt": "AI検索対策とAIにおすすめを聞く人に選ばれる記事の条件",
+      "link": "/blogs/blog354.html",
+      "date": "2026-11-04"
+    },
+    {
+      "id": 353,
+      "title": "AI画像の見分け方｜AIに聞く前の確認手順3つ",
+      "description": "AI画像の見分け方を解説。GoogleとOpenAIの検証機能を手がかりに、出所・検証シグナル・元情報を確認する手順と、仕事で使えるプロンプトを紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card353.webp",
+      "alt": "AI画像の見分け方と確認手順",
+      "link": "/blogs/blog353.html",
+      "date": "2026-11-03"
+    },
+    {
+      "id": 352,
+      "title": "AIにパソコン操作を任せる方法｜仕事で使うプロンプト3選",
+      "description": "AIにパソコン操作を任せる方法を解説。GPT-6.1 Terraの発表を手がかりに、最初に任せる業務、仕事で使うプロンプト3選、承認と記録の設計を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card352.webp",
+      "alt": "AIにパソコン操作を任せる方法",
+      "link": "/blogs/blog352.html",
+      "date": "2026-11-02"
+    },
+    {
+      "id": 351,
+      "title": "Geminiで資料を作る方法｜ファイルを直接編集するプロンプト3選",
+      "description": "Geminiで資料を作る方法を解説。Googleの最新機能をもとに、文書・表・スライドの下書きから確認、修正までを進める初心者向けプロンプト3選を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card351.webp",
+      "alt": "Geminiで資料を作成しファイルを直接編集する方法",
+      "link": "/blogs/blog351.html",
+      "date": "2026-11-01"
+    },
     {
       "id": 350,
       "title": "robots.txtでAI学習を拒否できる？ChatGPTの引用とは別に考える理由",
@@ -408,16 +513,96 @@
       "link": "/blogs/blog343.html",
       "date": "2026-10-23"
     },
-    {"id":342,"title":"ChatGPTで調べるプロンプト｜根拠を確かめる質問の書き方","description":"ChatGPTで調べるプロンプトを、検索範囲・一次情報・出典確認の指定から解説。仕事で使える質問例と、回答を確かめる手順を紹介します。","thumbnail":"/images/blogs_images/blog-card342.webp","alt":"ChatGPTで調べるプロンプトと出典確認の方法","link":"/blogs/blog342.html","date":"2026-10-22"},
-    {"id":341,"title":"AIに資料を要約させるプロンプト｜間違いを減らす指示と確認方法","description":"AIに資料を要約させるプロンプトを、目的・出力形式・推測禁止・確認箇所の4点から解説。仕事で使えるひな形と確認方法を紹介します。","thumbnail":"/images/blogs_images/blog-card341.webp","alt":"AIに資料を要約させるプロンプトと確認方法","link":"/blogs/blog341.html","date":"2026-10-21"},
-    {"id":340,"title":"AI導入の効果はどう測る？最初に見る3つの数字","description":"AI導入の効果をどう測るかを、時間・品質・事業への影響の3つの数字と、最初の1か月で試す手順から解説します。","thumbnail":"/images/blogs_images/blog-card340.webp","alt":"AI導入の効果を測る3つの数字","link":"/blogs/blog340.html","date":"2026-10-20"},
-    {"id":339,"title":"AIのプロンプトを保存する方法｜仕事で繰り返し使うコツ","description":"AIのプロンプトを保存して仕事で繰り返し使う方法を、コピーできるひな形と共有・見直しの手順で解説します。","thumbnail":"/images/blogs_images/blog-card339.webp","alt":"AIのプロンプトを保存して繰り返し使う方法","link":"/blogs/blog339.html","date":"2026-10-19"},
-    {"id":338,"title":"AIの回答が間違っている？仕事で使う前の確認方法","description":"AIの回答が間違っていると感じたときに、出典・日付・条件を確かめる方法と、再確認に使える質問例を解説します。","thumbnail":"/images/blogs_images/blog-card338.webp","alt":"AIの回答を仕事で使う前に確認する方法","link":"/blogs/blog338.html","date":"2026-10-18"},
-    {"id":337,"title":"AIを仕事で何に使う？最初の業務を選ぶ3つの質問","description":"AIを仕事で何に使うか迷う方へ、業務の選び方とそのまま使える質問例、試した結果の確かめ方を解説します。","thumbnail":"/images/blogs_images/blog-card337.webp","alt":"AIを仕事で何に使うか選ぶ方法","link":"/blogs/blog337.html","date":"2026-10-17"},
-    {"id":336,"title":"ChatGPT音声会話の使い方｜仕事で使える3つの話し方","description":"ChatGPT音声会話の使い方を、議事録の整理・メール下書き・相談の壁打ちで使える3つの話し方から解説。確認すべき注意点も紹介します。","thumbnail":"/images/blogs_images/blog-card336.webp","alt":"ChatGPT音声会話を仕事で活用する方法","link":"/blogs/blog336.html","date":"2026-10-16"},
-    {"id":335,"title":"【2026年10月】AIに顧客情報を入力していい？確認する3つのこと","description":"AIに顧客情報を入力してよいか、目的・情報の種類・送信先の3つで確認する方法を解説。問い合わせや議事録を安全に扱う手順を紹介します。","thumbnail":"/images/blogs_images/blog-card335.webp","alt":"AIに顧客情報を入力する前の確認方法","link":"/blogs/blog335.html","date":"2026-10-15"},
-    {"id":334,"title":"Geminiのタスク機能｜AIに予定とメールを任せる前の3つの確認","description":"Geminiのタスク機能を使う前に、予定・メール・連携アプリをAIへ任せる範囲を確認する3つの質問を解説します。","thumbnail":"/images/blogs_images/blog-card334.webp","alt":"Geminiのタスク機能で予定とメールを安全に任せる確認方法","link":"/blogs/blog334.html","date":"2026-10-14"},
-    {"id":333,"title":"【2026年10月】AI問い合わせ対応とは？返信文の下書きから始める3つの質問","description":"AI問い合わせ対応を、返信文の下書き・分類・確認の3つの質問で解説。小さな会社が安全に始める方法を紹介します。","thumbnail":"/images/blogs_images/blog-card333.webp","alt":"AI問い合わせ対応を返信文の下書きから始める方法","link":"/blogs/blog333.html","date":"2026-10-13"},
+    {
+      "id": 342,
+      "title": "ChatGPTで調べるプロンプト｜根拠を確かめる質問の書き方",
+      "description": "ChatGPTで調べるプロンプトを、検索範囲・一次情報・出典確認の指定から解説。仕事で使える質問例と、回答を確かめる手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card342.webp",
+      "alt": "ChatGPTで調べるプロンプトと出典確認の方法",
+      "link": "/blogs/blog342.html",
+      "date": "2026-10-22"
+    },
+    {
+      "id": 341,
+      "title": "AIに資料を要約させるプロンプト｜間違いを減らす指示と確認方法",
+      "description": "AIに資料を要約させるプロンプトを、目的・出力形式・推測禁止・確認箇所の4点から解説。仕事で使えるひな形と確認方法を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card341.webp",
+      "alt": "AIに資料を要約させるプロンプトと確認方法",
+      "link": "/blogs/blog341.html",
+      "date": "2026-10-21"
+    },
+    {
+      "id": 340,
+      "title": "AI導入の効果はどう測る？最初に見る3つの数字",
+      "description": "AI導入の効果をどう測るかを、時間・品質・事業への影響の3つの数字と、最初の1か月で試す手順から解説します。",
+      "thumbnail": "/images/blogs_images/blog-card340.webp",
+      "alt": "AI導入の効果を測る3つの数字",
+      "link": "/blogs/blog340.html",
+      "date": "2026-10-20"
+    },
+    {
+      "id": 339,
+      "title": "AIのプロンプトを保存する方法｜仕事で繰り返し使うコツ",
+      "description": "AIのプロンプトを保存して仕事で繰り返し使う方法を、コピーできるひな形と共有・見直しの手順で解説します。",
+      "thumbnail": "/images/blogs_images/blog-card339.webp",
+      "alt": "AIのプロンプトを保存して繰り返し使う方法",
+      "link": "/blogs/blog339.html",
+      "date": "2026-10-19"
+    },
+    {
+      "id": 338,
+      "title": "AIの回答が間違っている？仕事で使う前の確認方法",
+      "description": "AIの回答が間違っていると感じたときに、出典・日付・条件を確かめる方法と、再確認に使える質問例を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card338.webp",
+      "alt": "AIの回答を仕事で使う前に確認する方法",
+      "link": "/blogs/blog338.html",
+      "date": "2026-10-18"
+    },
+    {
+      "id": 337,
+      "title": "AIを仕事で何に使う？最初の業務を選ぶ3つの質問",
+      "description": "AIを仕事で何に使うか迷う方へ、業務の選び方とそのまま使える質問例、試した結果の確かめ方を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card337.webp",
+      "alt": "AIを仕事で何に使うか選ぶ方法",
+      "link": "/blogs/blog337.html",
+      "date": "2026-10-17"
+    },
+    {
+      "id": 336,
+      "title": "ChatGPT音声会話の使い方｜仕事で使える3つの話し方",
+      "description": "ChatGPT音声会話の使い方を、議事録の整理・メール下書き・相談の壁打ちで使える3つの話し方から解説。確認すべき注意点も紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card336.webp",
+      "alt": "ChatGPT音声会話を仕事で活用する方法",
+      "link": "/blogs/blog336.html",
+      "date": "2026-10-16"
+    },
+    {
+      "id": 335,
+      "title": "【2026年10月】AIに顧客情報を入力していい？確認する3つのこと",
+      "description": "AIに顧客情報を入力してよいか、目的・情報の種類・送信先の3つで確認する方法を解説。問い合わせや議事録を安全に扱う手順を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card335.webp",
+      "alt": "AIに顧客情報を入力する前の確認方法",
+      "link": "/blogs/blog335.html",
+      "date": "2026-10-15"
+    },
+    {
+      "id": 334,
+      "title": "Geminiのタスク機能｜AIに予定とメールを任せる前の3つの確認",
+      "description": "Geminiのタスク機能を使う前に、予定・メール・連携アプリをAIへ任せる範囲を確認する3つの質問を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card334.webp",
+      "alt": "Geminiのタスク機能で予定とメールを安全に任せる確認方法",
+      "link": "/blogs/blog334.html",
+      "date": "2026-10-14"
+    },
+    {
+      "id": 333,
+      "title": "【2026年10月】AI問い合わせ対応とは？返信文の下書きから始める3つの質問",
+      "description": "AI問い合わせ対応を、返信文の下書き・分類・確認の3つの質問で解説。小さな会社が安全に始める方法を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card333.webp",
+      "alt": "AI問い合わせ対応を返信文の下書きから始める方法",
+      "link": "/blogs/blog333.html",
+      "date": "2026-10-13"
+    },
     {
       "id": 1,
       "title": "AI開発とは？初心者でもわかる人工知能の作り方とビジネス活用法",
