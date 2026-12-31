@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 400,
+      "title": "Gemini Liveの使い方｜音声で始めるAI活用",
+      "description": "Gemini Liveの使い方を初心者向けに解説。音声での依頼例、画面共有や連携アプリを使う際の注意点を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card400.webp",
+      "alt": "Gemini Liveの使い方｜音声で始めるAI活用",
+      "link": "/blogs/blog400.html",
+      "date": "2026-12-31"
+    },
+    {
       "id": 399,
       "title": "Gemini in Chromeのスキルの使い方｜繰り返す指示を保存",
       "description": "Gemini in Chromeのスキルの使い方を初心者向けに解説。繰り返す指示の保存、参考ファイル、自動適用と仕事で試す際の注意点を紹介します。",

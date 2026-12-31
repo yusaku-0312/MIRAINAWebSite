@@ -705,3 +705,7 @@ MIRAINAの美容業界特化サービス。美容室・サロン向けにAI活�
 - [LLMOとは？サロン経営者向けにわかりやすく解説](https://miraina-ai.com/beauty-dx/blogs/blog003.html): ホットペッパービューティー登場時と同じ変化がAI検索で今起きている。ChatGPTに「おすすめサロン」として引用されるために何が必要かを専門用語なしで解説。
 - [美容室のChatGPT活用は、まず予約前後の導線から](https://miraina-ai.com/beauty-dx/blogs/blog004.html): 問い合わせ返信、事前案内、来店後フォローなど、予約前後のやり取りをChatGPTで整える考え方を実務目線で解説。現場負荷とお客様体験を同時に安定させる初手を整理。
 - [美容室がGoogle口コミを増やす方法](https://miraina-ai.com/beauty-dx/blogs/blog005.html): Google公式ポリシーを踏まえ、来店直後の投稿導線、声かけ、口コミ下書き、返信運用まで、美容室がGoogle口コミを増やす実務を解説。MEO、Google経由予約、HPB依存緩和、AI検索で選ばれやすい評判情報の蓄積につなげる記事。
+
+- [Gemini Liveの使い方｜音声で始めるAI活用](https://miraina-ai.com/blogs/blog400.html)
+  - **更新日**: 2026.12.31
+  - **概要**: Gemini Liveの始め方、音声の依頼例、画面共有や回答確認の注意点を解説。
