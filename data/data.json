@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 401,
+      "title": "Google検索のAIモードで仕事の計画を立てる方法",
+      "description": "Google検索のAIモードを使い、仕事の計画を立てる手順を初心者向けに解説。質問例、出典の確認、入力時の注意点を紹介します。",
+      "thumbnail": "/images/blogs_images/blog-card401.webp",
+      "alt": "Google検索のAIモードで仕事の計画を立てる方法",
+      "link": "/blogs/blog401.html",
+      "date": "2027-01-01"
+    },
+    {
       "id": 400,
       "title": "Gemini Liveの使い方｜音声で始めるAI活用",
       "description": "Gemini Liveの使い方を初心者向けに解説。音声での依頼例、画面共有や連携アプリを使う際の注意点を紹介します。",

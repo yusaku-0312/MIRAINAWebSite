@@ -709,3 +709,7 @@ MIRAINAの美容業界特化サービス。美容室・サロン向けにAI活�
 - [Gemini Liveの使い方｜音声で始めるAI活用](https://miraina-ai.com/blogs/blog400.html)
   - **更新日**: 2026.12.31
   - **概要**: Gemini Liveの始め方、音声の依頼例、画面共有や回答確認の注意点を解説。
+
+- [Google検索のAIモードで仕事の計画を立てる方法](https://miraina-ai.com/blogs/blog401.html)
+  - **更新日**: 2027.01.01
+  - **概要**: AIモードを使った仕事の計画の質問例と出典の確認方法を解説。
