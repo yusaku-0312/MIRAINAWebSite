@@ -1,6 +1,15 @@
 {
   "blogs": [
     {
+      "id": 402,
+      "title": "Geminiのテスト環境に不正アクセス｜利用企業の確認点",
+      "description": "Geminiのテスト環境への不正アクセスについてGoogleの発表を整理。対象、顧客データに関する説明、利用企業が確認したい点を解説します。",
+      "thumbnail": "/images/blogs_images/blog-card402.webp",
+      "alt": "Geminiのテスト環境に不正アクセス｜利用企業の確認点",
+      "link": "/blogs/blog402.html",
+      "date": "2027-01-02"
+    },
+    {
       "id": 401,
       "title": "Google検索のAIモードで仕事の計画を立てる方法",
       "description": "Google検索のAIモードを使い、仕事の計画を立てる手順を初心者向けに解説。質問例、出典の確認、入力時の注意点を紹介します。",
